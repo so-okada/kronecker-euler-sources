@@ -73,3 +73,6 @@ The output is `kronecker-entropy.pdf`. All section sources and required figure P
 [Sch01]: https://arxiv.org/abs/math/9911014
 [Weist]: https://doi.org/10.1090/S1088-4165-2013-00436-3
 
+## License
+
+This project's own Lean source files (`.lean`) in `lean/`: Apache 2.0.
