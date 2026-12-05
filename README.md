@@ -75,4 +75,4 @@ The output is `kronecker-entropy.pdf`. All section sources and required figure P
 
 ## License
 
-This project's own Lean source files (`.lean`) in `lean/`: Apache 2.0.
+This project's own Lean source files (`.lean`) in `lean/`: [Apache 2.0](LICENSES/Apache-2.0.txt).
